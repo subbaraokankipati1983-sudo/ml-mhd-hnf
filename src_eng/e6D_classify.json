@@ -1,0 +1,8 @@
+{
+ "n": 1000,
+ "ratio_ge1": 75,
+ "ge1_that_fail": 75,
+ "lt1_checked": 150,
+ "lt1_that_fail": 0,
+ "max_ratio": 1.1252472547781063
+}

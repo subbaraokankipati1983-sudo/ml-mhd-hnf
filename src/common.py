@@ -6,7 +6,7 @@ from model import solve, props, det_profile
 NAMES=['Ha','K','S','fw','D','Sr','Du','phi']
 SAMP=np.array([[0,5],[0,3],[0,0.6],[0.5,4],[0.1,2],[0,1.5],[0,1.15],[0,0.08]])
 OPT =np.array([[0,5],[0,3],[0,0.4],[0.5,3],[0.25,2],[0,1.0],[0,0.8],[0,0.08]])
-MODEL=dict(kfactor=True, A0micro=True, closure='velocity', nu_disp=True)   # V27 model: wall flux includes the dispersion conductivity
+MODEL=dict(kfactor=True, A0micro=True, closure='velocity', nu_disp=True)   # wall flux includes the dispersion conductivity
 def pdict(x, **extra):
     d=dict(zip(NAMES,[float(v) for v in x])); d.update(MODEL); d.update(extra); return d
 def run(x, einf=10.0, nodes=400, tol=1e-6, **extra):

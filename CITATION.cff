@@ -1,9 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the associated article."
-title: "ml-mhd-hnf: solver-in-the-loop optimization of an MHD micropolar hybrid nanofluid"
-date-released: "2026-10-10"
+title: "ml-mhd-hnf: solver-in-the-loop engineering design of an MHD micropolar hybrid nanofluid"
+version: "1.1.0"
+date-released: "2026-11-18"
 authors:
   - family-names: "Subbarao"
     given-names: "Kankipati"
     affiliation: "Dr. RVR NRI Institute of Technology (Deemed to be University)"
 license: MIT
+doi: 10.5281/zenodo.23735489
+repository-code: "https://github.com/subbaraokankipati1983-sudo/ml-mhd-hnf"

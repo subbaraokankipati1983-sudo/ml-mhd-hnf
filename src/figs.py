@@ -3,12 +3,12 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt, pickle
 from cycler import cycler
 plt.rcParams.update({"pdf.fonttype":42,"ps.fonttype":42,"font.family":"serif","mathtext.fontset":"stix","font.size":10,"axes.labelsize":11,"legend.fontsize":9,"legend.frameon":False,"axes.linewidth":0.8,"lines.linewidth":1.6,
- "axes.prop_cycle":cycler(color=["#000000","#D55E00","#0072B2","#009E73","#CC79A7","#E69F00"])+cycler(linestyle=["-","--","-.",":",(0,(5,1,1,1)),(0,(3,1,1,1,1,1))])})
+ "axes.prop_cycle":cycler(color=["#1f77b4","#d62728","#2ca02c","#ff7f0e","#9467bd","#17becf"])+cycler(linestyle=["-","--","-.",":",(0,(5,1,1,1)),(0,(3,1,1,1,1,1))])})
 O=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','figures')+os.sep; os.makedirs(O,exist_ok=True)
 NEWNAME={'Figure_10':'Figure_1','Figure_1':'Figure_2','Figure_2':'Figure_3','Figure_11':'Figure_4','Figure_8':'Figure_5a','Figure_9':'Figure_5b','Figure_3':'Figure_6a','Figure_4':'Figure_6b','Figure_5':'Figure_7','Figure_6':'Figure_8','Figure_7':'Figure_9'}  # numbering follows order of appearance in the manuscript
 def save(fig,n):
     n=NEWNAME.get(n,n)
-    fig.savefig(O+n+'.pdf',bbox_inches='tight'); fig.savefig(O+n+'.png',dpi=600,bbox_inches='tight'); plt.close(fig)
+    fig.savefig(O+n+'.pdf',bbox_inches='tight'); fig.savefig(O+n+'.png',dpi=500,bbox_inches='tight'); plt.close(fig)
 BASE=dict(Ha=1,K=0.5,S=0.2,fw=1.5,D=1,Sr=0.5,Du=0.3,phi=0.06)
 def prof(over,einf=8):
     d={**BASE,**over}; x=[d[k] for k in NAMES]; r=run(x,einf=einf,nodes=400,tol=1e-8); eta=np.linspace(0,6 if einf<=8 else einf,300); return eta,r['sol'].sol(eta)

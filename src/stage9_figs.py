@@ -18,4 +18,4 @@ ax[2].plot(x,[s[p]['Nu_at_ref'] for p in ps],'o-',color='tab:blue',label='refere
 ax[2].plot(x,[s[p]['best']['Nu'] for p in ps],'s--',color='tab:orange',label='re-optimized (seed 1)')
 ax[2].set_xlabel(r'Closure exponent $p$ in $k_d\propto|f^{\prime}|^{p}$'); ax[2].set_ylabel(r'$Nu_x$'); ax[2].legend(frameon=False,fontsize=7); ax[2].set_title('(c) Closure-exponent sweep',fontsize=8)
 fig.tight_layout()
-for e in ('pdf','png'): fig.savefig('../figures/Figure_11.'+e,dpi=300)
+for e in ('pdf','png'): fig.savefig('../figures/Figure_11.'+e,dpi=500)

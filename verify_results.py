@@ -1,4 +1,4 @@
-"""Checks the archived results against the values quoted in the manuscript (V28)."""
+"""Checks the archived results against the values quoted in the manuscript."""
 import json, numpy as np, os
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'results')
 v = json.load(open(f'{R}/val.json')); o = json.load(open(f'{R}/stage5.json')); s = json.load(open(f'{R}/stage2.json'))

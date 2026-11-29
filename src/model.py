@@ -1,4 +1,4 @@
-"""Collocation BVP solver for the micropolar hybrid-nanofluid similarity system (V27).
+"""Collocation BVP solver for the micropolar hybrid-nanofluid similarity system.
 
 Wall heat flux follows the conservation law q_w = -(k_hnf + k_d) dT/dy at y = 0, so the local Nusselt number is
 Nu_x = -(k_hnf/k_f) (1 + D g(0)) theta'(0), with g = f' (velocity closure) or |f''| (shear closure).
