@@ -1,6 +1,6 @@
 # ml-mhd-hnf
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23735489.svg)](https://doi.org/10.5281/zenodo.23735489)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24653829.svg)](https://doi.org/10.5281/zenodo.24653829)
 
 Solver-in-the-loop optimization and engineering design of an MHD micropolar Cu-Al2O3/water hybrid nanofluid boundary layer with suction, thermal dispersion, chemical reaction and Soret-Dufour coupling. The repository accompanies the article "Solver-verified, reliability-based design of suction cooling with a micropolar hybrid nanofluid layer".
 
